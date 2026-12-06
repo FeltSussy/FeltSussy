@@ -1,16 +1,31 @@
-## Hi there 👋
+# Привет, меня зовут Павел
 
-<!--
-**FeltSussy/FeltSussy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PHP backend-разработчик, занимаюсь серверной веб-разработкой.
 
-Here are some ideas to get you started:
+Участвую в open-source, развиваю pet-проекты и получаю практический опыт командной разработки.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Мне интересно понимать приложение целиком — от структуры кода и бизнес-логики до работы с базой данных, сборки и запуска окружения. Постепенно расширяю стек и инженерные навыки, чтобы решать более сложные задачи.
+
+## Стек
+
+### Backend
+
+PHP 8.5 · Laravel 13 · SQL · PostgreSQL 18
+
+### Frontend
+
+HTML · CSS · Blade
+
+### Тестирование
+
+PHPUnit 13
+
+### Инструменты и инфраструктура
+
+Composer · Git · GitHub · Docker · Docker Compose · Linux/CLI
+
+## Контакты
+
+Email: [timoshin.contact@gmail.com](mailto:timoshin.contact@gmail.com)  
+Telegram: [@felt17](https://t.me/felt17)  
+GitHub: [FeltSussy](https://github.com/FeltSussy)
